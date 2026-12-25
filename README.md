@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Abdullah Al Noman, Software Engineer and System Architect. Shine like the sun, even when no one is watching."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Abdullah Al Noman, Software Engineer and System Architect"></picture>
 
 <p align="center">
 <a href="https://aalnoman.info"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="33" alt="Website"></picture></a>
@@ -9,9 +9,11 @@
 <a href="mailto:noman.jnu1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="33" alt="Email"></picture></a>
 </p>
 
-### Salam, I'm Noman
+### What I do
 
-I live between Bangladesh and Norway. I design systems and build them, from the database to the screen, at [Qif Studio](https://qifstudio.com), my software and design studio, and at [Sirat Technologies](https://sirat.no), which I co-founded.
+**Software and ERP** · **Mobile apps** · **Automation** · **Websites** · **IT support** · **SEO and AI search**
+
+I plan the system first, then build it: database, back end and the screens people use.
 
 ### Things I've made
 
@@ -27,4 +29,4 @@ I live between Bangladesh and Norway. I design systems and build them, from the 
 
 `PHP` `Laravel` `Vue 3` `Inertia.js` `MySQL` `MariaDB`
 
-<p align="center"><sub>Switch between light and dark mode: night falls, the sun stays.</sub></p>
+<p align="center"><sub>Shine like the sun, even when no one is watching.</sub></p>
