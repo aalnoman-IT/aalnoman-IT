@@ -27,12 +27,24 @@ I plan the system first, then build it: database, back end and the screens peopl
 
 <a href="https://t.me/equran_no_bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-bot-dark.svg"><img src="assets/work-bot-light.svg" width="100%" alt="@equran_no_bot: explore the Quran inside Telegram"></picture></a>
 
-### What I build with
+### Frameworks & Stack
 
-**Frameworks:** `Laravel` `Vue 3` `Inertia.js` `Next.js` `React` `Flutter`
+**Backend & Full Stack**<br>
+`PHP 8+` `Laravel` `.NET` `Python` `Node.js` `Inertia.js` `REST & GraphQL APIs`
 
-**Languages:** `PHP` `JavaScript` `TypeScript` `Dart`
+**Frontend**<br>
+`Vue 3` `React` `Next.js` `TypeScript` `Tailwind CSS`
 
-**Databases:** `MySQL` `MariaDB`
+**Mobile & Cross Platform**<br>
+`iOS` `Android` `Flutter` `Progressive Web Apps (PWA)`
+
+**Cybersecurity & Data**<br>
+`Application Security` `MySQL` `PostgreSQL` `Redis`
+
+**Payments & Automation**<br>
+`Vipps` `PayPal` `Stripe` `AI Automation` `Telegram Bots`
+
+**Infrastructure & DevOps**<br>
+`Linux` `LiteSpeed` `Nginx` `CI/CD` `Cloud Deployment`
 
 <p align="center"><sub>Shine like the sun, even when no one is watching.</sub></p>
