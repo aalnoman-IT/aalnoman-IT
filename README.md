@@ -15,6 +15,10 @@
 
 I plan the system first, then build it: database, back end and the screens people use.
 
+### My last 26 weeks on GitHub
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="My GitHub contributions over the last 26 weeks. The sun crosses the calendar and each working day lights up."></picture>
+
 ### Things I've made
 
 <a href="https://apply.fouzschools.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-fouz-dark.svg"><img src="assets/work-fouz-light.svg" width="100%" alt="Fouz Schools: online admissions for an Islamic school in London"></picture></a>
