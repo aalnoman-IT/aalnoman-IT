@@ -1,16 +1,30 @@
-## Hi there 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Abdullah Al Noman, Software Engineer and System Architect. Shine like the sun, even when no one is watching."></picture>
 
-<!--
-**aalnoman-IT/aalnoman-IT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<a href="https://aalnoman.info"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="33" alt="Website"></picture></a>
+<a href="https://www.linkedin.com/in/aalnoman-it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="33" alt="LinkedIn"></picture></a>
+<a href="https://t.me/aalnoman_it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-telegram-dark.svg"><img src="assets/link-telegram-light.svg" height="33" alt="Telegram"></picture></a>
+<a href="https://x.com/aalnoman_IT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" height="33" alt="X"></picture></a>
+<a href="https://www.instagram.com/aalnoman.it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" height="33" alt="Instagram"></picture></a>
+<a href="mailto:noman.jnu1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="33" alt="Email"></picture></a>
+</p>
 
-Here are some ideas to get you started:
+### Salam, I'm Noman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I live between Bangladesh and Norway. I design systems and build them, from the database to the screen, at [Qif Studio](https://qifstudio.com), my software and design studio, and at [Sirat Technologies](https://sirat.no), which I co-founded.
+
+### Things I've made
+
+<a href="https://equran.no"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-equran-dark.svg"><img src="assets/work-equran-light.svg" width="100%" alt="equran.no: the Quran, Arabic and Norwegian side by side"></picture></a>
+
+<a href="https://zakat.equran.no"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-zakat-dark.svg"><img src="assets/work-zakat-light.svg" width="100%" alt="zakat.equran.no: a zakat calculator, one part in forty"></picture></a>
+
+<a href="https://iqskole.no"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-iqskole-dark.svg"><img src="assets/work-iqskole-light.svg" width="100%" alt="iqskole.no: a Quran school that teaches live, online"></picture></a>
+
+<a href="https://t.me/equran_no_bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-bot-dark.svg"><img src="assets/work-bot-light.svg" width="100%" alt="@equran_no_bot: explore the Quran inside Telegram"></picture></a>
+
+### What I build with
+
+`PHP` `Laravel` `Vue 3` `Inertia.js` `MySQL` `MariaDB`
+
+<p align="center"><sub>Switch between light and dark mode: night falls, the sun stays.</sub></p>
