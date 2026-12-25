@@ -17,6 +17,8 @@ I plan the system first, then build it: database, back end and the screens peopl
 
 ### Things I've made
 
+<a href="https://apply.fouzschools.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-fouz-dark.svg"><img src="assets/work-fouz-light.svg" width="100%" alt="Fouz Schools: online admissions for an Islamic school in London"></picture></a>
+
 <a href="https://equran.no"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-equran-dark.svg"><img src="assets/work-equran-light.svg" width="100%" alt="equran.no: the Quran, Arabic and Norwegian side by side"></picture></a>
 
 <a href="https://zakat.equran.no"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-zakat-dark.svg"><img src="assets/work-zakat-light.svg" width="100%" alt="zakat.equran.no: a zakat calculator, one part in forty"></picture></a>
@@ -27,6 +29,10 @@ I plan the system first, then build it: database, back end and the screens peopl
 
 ### What I build with
 
-`PHP` `Laravel` `Vue 3` `Inertia.js` `MySQL` `MariaDB`
+**Frameworks:** `Laravel` `Vue 3` `Inertia.js` `Next.js` `React` `Flutter`
+
+**Languages:** `PHP` `JavaScript` `TypeScript` `Dart`
+
+**Databases:** `MySQL` `MariaDB`
 
 <p align="center"><sub>Shine like the sun, even when no one is watching.</sub></p>
